@@ -2,7 +2,7 @@ package com.example.testSpringSecurity.ModelEntity;
 
 
 import jakarta.persistence.*;
-
+@Table(name = "persona")
 @Entity
 public class Persona {
 
@@ -12,6 +12,7 @@ public class Persona {
     @Basic
 
     String ubication;
+    @Column(name = "full_name")
     String fullname;
     String image;
     String position;
@@ -25,5 +26,45 @@ public class Persona {
     }
 
     public Persona() {
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getUbication() {
+        return ubication;
+    }
+
+    public void setUbication(String ubication) {
+        this.ubication = ubication;
+    }
+
+    public String getFullname() {
+        return fullname;
+    }
+
+    public void setFullname(String fullname) {
+        this.fullname = fullname;
+    }
+
+    public String getImage() {
+        return image;
+    }
+
+    public void setImage(String image) {
+        this.image = image;
+    }
+
+    public String getPosition() {
+        return position;
+    }
+
+    public void setPosition(String position) {
+        this.position = position;
     }
 }

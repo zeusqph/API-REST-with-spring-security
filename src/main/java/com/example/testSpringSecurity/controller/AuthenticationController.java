@@ -1,4 +1,4 @@
-package com.example.testSpringSecurity.CONTROLLER;
+package com.example.testSpringSecurity.controller;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;

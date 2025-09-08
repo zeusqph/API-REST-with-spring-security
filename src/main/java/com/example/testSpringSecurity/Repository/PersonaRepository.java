@@ -1,4 +1,9 @@
 package com.example.testSpringSecurity.Repository;
+import com.example.testSpringSecurity.ModelEntity.Persona;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public class PersonaRepository {
+@Repository
+public interface PersonaRepository  extends JpaRepository<Persona, Long>  {
+
 }
